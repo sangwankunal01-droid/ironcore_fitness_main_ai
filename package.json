@@ -1,0 +1,20 @@
+{
+  "name": "ironcore-fitness-fullstack",
+  "version": "1.0.0",
+  "description": "IRONCORE Fitness - Commercial Fitness Platform Full-Stack Monorepo",
+  "scripts": {
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "start": "cd backend && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "fitness",
+    "commercial-gym",
+    "react",
+    "express",
+    "full-stack"
+  ],
+  "author": "IRONCORE Athletic Systems",
+  "license": "MIT"
+}

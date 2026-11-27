@@ -1,0 +1,21 @@
+{
+  "name": "ironcore-fitness-frontend",
+  "version": "1.0.0",
+  "description": "IRONCORE Fitness - High-Performance Commercial Fitness E-Commerce Frontend Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "server": "node server.js"
+  },
+  "keywords": [
+    "fitness",
+    "ecommerce",
+    "commercial-gym",
+    "ironcore",
+    "tailwind",
+    "spa"
+  ],
+  "author": "IRONCORE Athletic Systems",
+  "license": "MIT"
+}
